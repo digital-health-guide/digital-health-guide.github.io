@@ -1,0 +1,1 @@
+import{$ as e,et as t}from"../chunks/g9__6whv.js";import{t as n}from"../chunks/BtmGnToq.js";function r(r,i){t(i,!0),n(r,{get doc(){return i.data.doc},get alternates(){return i.data.alternates}}),e()}export{r as component};

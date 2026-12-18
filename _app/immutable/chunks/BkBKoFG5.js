@@ -1,0 +1,1 @@
+var e=new Set;function t(){try{return!1}catch{return!1}}function n(e){let t=globalThis.lilyWarnings;return t===!1?!0:t&&typeof t==`object`&&e!==void 0?t[e]===!1:!1}function r(r,i){t()&&(n(i)||e.has(r)||(e.add(r),console.warn(`[Lily] ${r}`)))}function i(e,...t){t.some(Boolean)||r(`${e} has no accessible name. Set its label (WCAG 4.1.2).`,e)}export{i as t};
